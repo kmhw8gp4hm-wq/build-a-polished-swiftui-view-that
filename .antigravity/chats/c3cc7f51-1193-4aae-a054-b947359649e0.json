@@ -4,5 +4,18 @@
   "createdAt": "2026-12-22T20:41:49.881Z",
   "filename": "c3cc7f51-1193-4aae-a054-b947359649e0.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "15dcbc74-d02e-4893-ab35-d8efa8ef709e",
+      "role": "user",
+      "content": "4/0Abco6UnPyOgkubglKM6NDEPKkDEf4dEBA1OwsVFBANc3Vp91DQQsLVP7u7ITwn-9NI7BPQ",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-xhigh",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-22T21:29:31.176Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
